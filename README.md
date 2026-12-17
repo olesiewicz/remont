@@ -4,7 +4,7 @@ Jednostronicowa prezentacja remontu i adaptacji mieszkania, dostępna bez hasła
 
 ## Publikacja
 
-GitHub Pages: gałąź `main`, katalog `/`. Domena: `remont.olesiewicz.pl`.
+GitHub Pages: gałąź `main`, katalog `/`. Domena: `www.remont.olesiewicz.pl`.
 
 Treści strony są zapisane w `content.json`, rzuty i model 3D w `assets/`. Są publicznie dostępne. Nie dodawać prywatnych dokumentów źródłowych ani danych dostępowych.
 

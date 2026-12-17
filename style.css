@@ -34,3 +34,11 @@ html{scroll-behavior:smooth}.gate-mark{display:flex;flex-direction:column;align-
 .walk-head{margin-bottom:13.4px}
 .sources{font-size:1rem;line-height:1.75;color:var(--ink)}
 @media(max-width:700px){.content-section{padding-top:21.6px}.content-section+.content-section{margin-top:30px}.tiles{margin-bottom:27px}}
+
+/* Keep paired drawings and their captions on shared horizontal tracks. */
+.plan-pair{row-gap:0}
+.plan-pair>.figure{display:grid;grid-template-rows:subgrid;grid-row:span 2;row-gap:0}
+.plan-pair>.figure>button{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;align-self:stretch;min-height:0}.plan-pair>.figure>button>img{flex:none}
+.stage .plan-pair{gap:0 20px}
+.stage .plan-pair>.figure:nth-child(2)>button{padding-left:6px;padding-right:6px;padding-top:calc(12px + 1.9%)}
+@media(max-width:700px){.plan-pair{row-gap:24px}.stage .plan-pair{row-gap:20px}}
