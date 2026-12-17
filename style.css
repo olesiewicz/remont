@@ -9,3 +9,16 @@ html{scroll-behavior:smooth}.gate-mark{display:flex;flex-direction:column;align-
 .menu-toggle{display:none;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:7px;padding:8px 11px;color:var(--ink);font-size:.85rem}.top{flex-wrap:nowrap}.section-menu{flex-wrap:nowrap}.section-menu a{white-space:nowrap}@media(max-width:900px){.top{padding:13px 22px;gap:14px}.menu-toggle{display:inline-flex;margin-left:auto}.section-menu{display:none;position:absolute;right:22px;top:calc(100% - 3px);width:min(300px,calc(100vw - 44px));padding:10px;flex-direction:column;align-items:stretch;gap:2px;background:#fff;border:1px solid var(--line);border-radius:9px;box-shadow:0 12px 30px #24372f18}.menu-open .section-menu{display:flex}.section-menu a{font-size:.9rem;padding:11px 12px;border-radius:5px}.section-menu a:hover{background:var(--soft)}.content-section{scroll-margin-top:88px}}
 
 .hero{margin:28px auto}.hero h1{margin-bottom:0}.tiles{margin-top:28px}.sources a{text-underline-offset:3px}.sources li{margin:10px 0}
+
+/* Shared grid tracks keep card subtitles aligned, including wrapped headings. */
+.tile{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0}
+.tile-copy{display:contents;text-align:center}
+.tile h2{margin:0;padding:12px 21px 9px;border-top:1px solid #edf0ed;text-align:center}
+.tile p{padding:0 21px 24px;text-align:center}
+.tiles{margin-bottom:48px}
+.content-section{border-top:3px solid var(--green);margin:0;padding-top:32px;display:flow-root}
+.content-section+.content-section{margin-top:56px}
+.content-section>:last-child{margin-bottom:0}
+.content-section:last-child{padding-bottom:56px}
+@media(max-width:900px){.tile h2{padding-left:15px;padding-right:15px}.tile p{padding:0 15px 20px}}
+@media(max-width:700px){.tiles{margin-bottom:36px}.content-section{padding-top:24px}.content-section+.content-section{margin-top:40px}.content-section:last-child{padding-bottom:40px}}
