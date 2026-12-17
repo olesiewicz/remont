@@ -4,8 +4,10 @@ Jednostronicowa prezentacja remontu i adaptacji mieszkania, dostępna bez hasła
 
 ## Publikacja
 
-GitHub Pages: gałąź `main`, katalog `/`. Domena: `www.remont.olesiewicz.pl`.
+GitHub Pages: gałąź `main`, katalog `/`. Domena: `remont.olesiewicz.pl`.
 
 Treści strony są zapisane w `content.json`, rzuty i model 3D w `assets/`. Są publicznie dostępne. Nie dodawać prywatnych dokumentów źródłowych ani danych dostępowych.
 
 Dokumenty źródłowe pozostają na Dysku Google. Ich zmiany nie pojawiają się automatycznie na stronie: aktualizacja wymaga ponownego wygenerowania treści i publikacji.
+
+Główny adres działa bez `www`. Rekord CNAME `remont` wskazuje na `olesiewicz.github.io.`. Wariant `www.remont` przekierowuje przez redirect.pizza na `https://remont.olesiewicz.pl/` (301, zachowanie ścieżki i parametrów); jego CNAME powinien wskazywać na `edge.redirect.pizza.`.
