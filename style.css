@@ -60,3 +60,5 @@ body.walk-expanded{overflow:hidden}.walk-wrap.is-expanded{position:fixed;inset:0
 #lightbox.fit .lightbox-viewport{display:flex;align-items:center;justify-content:center}
 #lightbox.fit img{max-width:100%;max-height:100%;object-fit:contain;min-width:0;min-height:0}
 @media(max-width:700px){.hero .project-subtitle{font-size:.95rem}#lightbox{width:calc(100vw - 16px);height:94svh}.lightbox-toolbar{gap:8px;padding:10px;flex-wrap:wrap}.lightbox-toolbar p{width:100%;font-size:.9rem}.lightbox-toolbar button{font-size:.8rem}}
+
+.hero .project-subtitle{margin-top:8px}.hero{margin-bottom:21px}.tiles{margin-top:21px}
